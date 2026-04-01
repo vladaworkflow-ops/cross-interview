@@ -10,9 +10,9 @@
 
 **Email:** vlada.work.flow@gmail.com
 
-**Preferred Interview Times:** - I am available until 16 April 2025.
-- Monday-Friday, 10:00 - 19:00 UTC+3
-- Weekends, 10:00 - 19:00 UTC+3
+**Preferred Interview Times:** - I am available from 4 until 16 April 2025.
+- Monday-Friday, 10:00 - 19:00 UTC+2 (Poland)
+- Weekends, 10:00 - 19:00 UTC+2 (Poland)
 
 **Additional Notes:**
 “After April 16, I will need to coordinate the date and time in advance, as I’m not sure about my availability. 
